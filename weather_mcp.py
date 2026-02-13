@@ -57,5 +57,10 @@ async def get_forecast(latitude: float, longitude: float) -> str:
     return "\n---\n".join(str(forecast) for forecast in forecasts)
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     mcp.run(transport="stdio")
+
+
+if __name__ == "__main__":
+    main()
